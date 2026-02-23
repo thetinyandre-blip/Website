@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vahethe Jeweller</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+      background-color: #222;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1592878849124-ef07d503b8f4?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+    }
+    .product {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      color: #555;
+      margin: 5px 0 15px;
+    }
+    .product button {
+      padding: 10px 20px;
+      background-color: #c59d5f;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .product button:hover {
+      background-color: #a17b45;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vahethe Jeweller</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    Luxury Jewellery Crafted With Love ✨
+  </section>
+
+  <section id="products" class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1592878849124-ef07d503b8f4?auto=format&fit=crop&w=600&q=80" alt="Gold Necklace">
+      <h3>Gold Necklace</h3>
+      <p>$1200</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1585386959984-a4155220f0f0?auto=format&fit=crop&w=600&q=80" alt="Diamond Ring">
+      <h3>Diamond Ring</h3>
+      <p>$2200</p>
+      <button>Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1585386959984-a4155220f0f0?auto=format&fit=crop&w=600&q=80" alt="Silver Bracelet">
+      <h3>Silver Bracelet</h3>
+      <p>$450</p>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+
+  <section id="about" style="padding:40px 20px; text-align:center;">
+    <h2>About Vahethe Jeweller</h2>
+    <p>We craft luxury jewellery with passion and care. Every piece is designed to make you shine.</p>
+  </section>
+
+  <section id="contact" style="padding:40px 20px; text-align:center;">
+    <h2>Contact Us</h2>
+    <p>Email: info@vahethejeweller.com</p>
+    <p>Instagram/TikTok: @vahethejeweller</p>
+  </section>
+
+  <footer>
+    &copy; 2026 Vahethe Jeweller | All Rights Reserved
+  </footer>
+
+</body>
+</html>
